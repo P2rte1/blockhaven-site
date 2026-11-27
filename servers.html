@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Blockhaven Minecraft servers: survival, hardcore, creative plots, sky isles, redstone, and minigames.">
+    <meta name="theme-color" content="#315a2b">
+    <title>Servers · Blockhaven</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-cyborg-gaming.css">
+    <link rel="stylesheet" href="assets/css/blockhaven.css">
+    <noscript><style>.js-preloader{display:none!important}</style></noscript>
+  </head>
+  <body class="mc">
+    <div id="js-preloader" class="js-preloader">
+      <div class="preloader-inner">
+        <span class="dot"></span>
+        <div class="dots"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="header-area header-sticky">
+      <div class="container">
+        <nav class="main-nav" aria-label="Primary">
+          <a href="index.html" class="logo">
+            <span class="wordmark"><span class="grass-block" aria-hidden="true"></span>Blockhaven</span>
+          </a>
+          <div class="search-input">
+            <form id="search" action="servers.html" method="get" role="search">
+              <label class="visually-hidden" for="searchText">Search worlds</label>
+              <input type="search" placeholder="Search worlds" id="searchText" name="q">
+              <i class="fa fa-search" aria-hidden="true"></i>
+              <button type="submit" class="visually-hidden">Search</button>
+            </form>
+          </div>
+          <ul class="nav" id="site-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="servers.html" class="active" aria-current="page">Servers</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+          <button class="menu-trigger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+            <span>Menu</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content" class="container">
+      <div class="page-content">
+        <section class="stone-panel" aria-labelledby="servers-title">
+          <div class="heading-section">
+            <h4 id="servers-title"><em>Worlds</em> you can join</h4>
+          </div>
+          <p class="lede">Choose a world, check its game mode, then copy the connection address. Replace <code>YOUR_SERVER_IP_HERE</code> with your real server IP before you publish this site.</p>
+          <div class="mode-bar" role="navigation" aria-label="Server types">
+            <a class="mode-link active" href="servers.html" data-mode="all">All</a>
+            <a class="mode-link" href="servers.html?mode=survival" data-mode="survival">Survival</a>
+            <a class="mode-link" href="servers.html?mode=hardcore" data-mode="hardcore">Hardcore</a>
+            <a class="mode-link" href="servers.html?mode=creative" data-mode="creative">Creative</a>
+            <a class="mode-link" href="servers.html?mode=minigames" data-mode="minigames">Minigames</a>
+            <a class="mode-link" href="servers.html?mode=skyblock" data-mode="skyblock">Sky isles</a>
+            <a class="mode-link" href="servers.html?mode=technical" data-mode="technical">Redstone</a>
+          </div>
+          <p id="filter-count">6 worlds match.</p>
+          <p id="filter-empty" hidden>No worlds match that search. <a href="servers.html">Show every server</a>.</p>
+        </section>
+
+        <section class="most-popular" aria-label="Server list">
+          <div class="row">
+            <div class="col-lg-4 col-sm-6" data-filter-item data-mode="survival" data-filter-text="meadow survival java 1.21 villages market peaceful YOUR_SERVER_IP_HERE">
+              <article class="item server-card" id="meadow">
+                <img class="card-photo" src="assets/images/popular-01.jpg" alt="">
+                <span class="tag tag-survival">Survival</span>
+                <h4>Meadow Survival</h4>
+                <p>A shared overworld with protected starter chests, a market row, and no griefing outside claimed plots.</p>
+                <ul>
+                  <li><i class="fa fa-users" aria-hidden="true"></i> Sample player count</li>
+                  <li><i class="fa fa-check" aria-hidden="true"></i> Java 1.21</li>
+                </ul>
+                <p class="address">YOUR_SERVER_IP_HERE</p>
+                <button class="mc-button" type="button" data-copy="YOUR_SERVER_IP_HERE">Copy address</button>
+              </article>
+            </div>
+            <div class="col-lg-4 col-sm-6" data-filter-item data-mode="hardcore" data-filter-text="cinder hollow hardcore nether one life YOUR_SERVER_IP_HERE">
+              <article class="item server-card" id="cinder">
+                <img class="card-photo" src="assets/images/popular-02.jpg" alt="">
+                <span class="tag tag-hardcore">Hardcore</span>
+                <h4>Cinder Hollow</h4>
+                <p>One shared life. If you fall, you become a guide and can still chat, trade maps, and cheer from the gallery.</p>
+                <ul>
+                  <li><i class="fa fa-users" aria-hidden="true"></i> Sample player count</li>
+                  <li><i class="fa fa-check" aria-hidden="true"></i> Java 1.21</li>
+                </ul>
+                <p class="address">YOUR_SERVER_IP_HERE</p>
+                <button class="mc-button" type="button" data-copy="YOUR_SERVER_IP_HERE">Copy address</button>
+              </article>
+            </div>
+            <div class="col-lg-4 col-sm-6" data-filter-item data-mode="creative" data-filter-text="plot quarry creative plots build sunday YOUR_SERVER_IP_HERE">
+              <article class="item server-card" id="quarry">
+                <img class="card-photo" src="assets/images/popular-03.jpg" alt="">
+                <span class="tag tag-creative">Creative</span>
+                <h4>Plot &amp; Quarry</h4>
+                <p>Each neighbor gets one plot. The quarry chest is for tests, not for clearing someone else's build.</p>
+                <ul>
+                  <li><i class="fa fa-users" aria-hidden="true"></i> Sample player count</li>
+                  <li><i class="fa fa-check" aria-hidden="true"></i> Java 1.21</li>
+                </ul>
+                <p class="address">YOUR_SERVER_IP_HERE</p>
+                <button class="mc-button" type="button" data-copy="YOUR_SERVER_IP_HERE">Copy address</button>
+              </article>
+            </div>
+            <div class="col-lg-4 col-sm-6" data-filter-item data-mode="minigames" data-filter-text="lantern games spleef boat race parkour minigames YOUR_SERVER_IP_HERE">
+              <article class="item server-card" id="lantern">
+                <img class="card-photo" src="assets/images/popular-04.jpg" alt="">
+                <span class="tag tag-minigames">Minigames</span>
+                <h4>Lantern Games</h4>
+                <p>Short rounds of spleef, ice boat races, and a parkour loop rebuilt by the event host each Friday.</p>
+                <ul>
+                  <li><i class="fa fa-users" aria-hidden="true"></i> Sample player count</li>
+                  <li><i class="fa fa-check" aria-hidden="true"></i> Java 1.21</li>
+                </ul>
+                <p class="address">YOUR_SERVER_IP_HERE</p>
+                <button class="mc-button" type="button" data-copy="YOUR_SERVER_IP_HERE">Copy address</button>
+              </article>
+            </div>
+            <div class="col-lg-4 col-sm-6" data-filter-item data-mode="skyblock" data-filter-text="sky orchard skyblock island farms YOUR_SERVER_IP_HERE">
+              <article class="item server-card" id="orchard">
+                <img class="card-photo" src="assets/images/popular-05.jpg" alt="">
+                <span class="tag tag-skyblock">Sky isles</span>
+                <h4>Sky Orchard</h4>
+                <p>Start on a tree, grow an island, and visit neighbors by the bridge contest held once a month.</p>
+                <ul>
+                  <li><i class="fa fa-users" aria-hidden="true"></i> Sample player count</li>
+                  <li><i class="fa fa-check" aria-hidden="true"></i> Java 1.21</li>
+                </ul>
+                <p class="address">YOUR_SERVER_IP_HERE</p>
+                <button class="mc-button" type="button" data-copy="YOUR_SERVER_IP_HERE">Copy address</button>
+              </article>
+            </div>
+            <div class="col-lg-4 col-sm-6" data-filter-item data-mode="technical" data-filter-text="redstone workshop farms contraptions YOUR_SERVER_IP_HERE technical">
+              <article class="item server-card" id="workshop">
+                <img class="card-photo" src="assets/images/popular-06.jpg" alt="">
+                <span class="tag tag-technical">Redstone</span>
+                <h4>Redstone Workshop</h4>
+                <p>A flat world for farms and flying machines. Ask before you borrow a neighbor's repeater line.</p>
+                <ul>
+                  <li><i class="fa fa-users" aria-hidden="true"></i> Sample player count</li>
+                  <li><i class="fa fa-check" aria-hidden="true"></i> Java 1.21</li>
+                </ul>
+                <p class="address">YOUR_SERVER_IP_HERE</p>
+                <button class="mc-button" type="button" data-copy="YOUR_SERVER_IP_HERE">Copy address</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="stone-panel" id="connection" aria-labelledby="connection-title">
+          <h4 id="connection-title"><em>Before</em> you connect</h4>
+          <div class="row">
+            <div class="col-md-4">
+              <h3>Version</h3>
+              <p>Sample cards say Java Edition 1.21. Put your real version, mod list, and whitelist rule here.</p>
+            </div>
+            <div class="col-md-4">
+              <h3>Voice and map</h3>
+              <p>There is no live map yet. Link your map and voice room from the <a href="community.html#gatherings">community hall</a> when you have them.</p>
+            </div>
+            <div class="col-md-4">
+              <h3>Conduct</h3>
+              <p>Griefing, traps in public paths, and taking from unattended chests are covered in the <a href="community.html#guidelines">guidelines</a>.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Blockhaven is a customizable community template. Replace sample server details, dates, staff names, and screenshots before publishing.</p>
+        <p>Minecraft is a trademark of Mojang. This fan site is not an official Minecraft site.</p>
+        <p>Layout adapted from <a href="https://templatemo.com/tm-579-cyborg-gaming" target="_blank" rel="noopener">TemplateMo 579 Cyborg Gaming</a>.</p>
+        <p class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="servers.html">Servers</a>
+          <a href="events.html">Events</a>
+          <a href="community.html">Community</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="scripts/site.js"></script>
+  </body>
+</html>
